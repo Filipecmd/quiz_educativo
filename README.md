@@ -1,43 +1,37 @@
-# Quiz Educativo
+# 📚 Quiz Educativo
 
-## Problema
-Estudantes têm dificuldade em revisar conteúdos de forma divertida e interativa.
+## 📌 Problema
+A dificuldade dos alunos em fixar conteúdos de forma interativa e dinâmica, utilizando apenas métodos tradicionais de ensino.
 
-## Justificativa
-O app contribui para o ODS 4 (Educação de Qualidade), oferecendo uma forma gamificada de aprendizagem.
+## 🎯 Justificativa
+O uso de aplicativos móveis pode tornar o aprendizado mais atrativo, permitindo que os estudantes pratiquem conteúdos em formato de quiz, com feedback imediato.
 
-## Público-Alvo
-Estudantes e professores que desejam revisar conteúdos de maneira prática.
+## 🥅 Objetivos
+- Desenvolver um aplicativo de quiz educativo em Flutter.
+- Proporcionar uma experiência interativa para reforçar conteúdos.
+- Disponibilizar o APK para instalação em dispositivos Android.
 
-## Objetivos
-- Criar quizzes interativos.
-- Mostrar pontuação ao final.
-- Incentivar o uso da tecnologia na educação.
+## 🖼️ Screenshots
+### Tela Inicial
+![Tela Inicial](screenshots/tela_inicial.png)
 
-## Tipo de Aplicação
-Aplicativo híbrido desenvolvido em Flutter.
+### Tela de Pergunta
+![Tela Pergunta](screenshots/tela_pergunta.png)
 
-## Instalação e Uso
-1. Instale o arquivo `app-release.apk` no celular Android.
-2. Abra o aplicativo.
-3. Escolha um quiz e responda às perguntas.
-4. Veja sua pontuação ao final.
+### Tela de Resultado
+![Tela Resultado](screenshots/tela_resultado.png)
 
-## Requisitos
-- Android 8.0 ou superior.
-- Flutter SDK 3.38.3 (para compilar o código).
+## 📲 Instalação do Aplicativo
+Para testar o aplicativo no celular, basta baixar o APK abaixo:
 
-## Evidências
-- Tela inicial do app.
-- Tela de perguntas.
-- Tela de resultado.
+[⬇️ Download do APK](release/app-release.apk)
 
-## Referências
-- ONU – ODS 4: Educação de Qualidade.
-- Flutter Documentation.
-- Material Design Guidelines.
+Depois de baixar, abra o arquivo no celular e siga as instruções para instalar.
 
-## Evideências Visuais
-![Tela inicial](screenshots/tela_inicial.png)
-![Tela de perguntas](screenshots/tela_pergunta.png)
-![Tela de resultado](screenshots/tela_resultado.png)
+## 🛠️ Tecnologias Utilizadas
+- Flutter
+- Dart
+- Git/GitHub
+
+## 👨‍💻 Autor
+Projeto desenvolvido por **Filipe** para a disciplina de Programação para Dispositivos Móveis.
